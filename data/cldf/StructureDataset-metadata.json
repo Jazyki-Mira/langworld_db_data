@@ -9,7 +9,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ValueTable",
-            "dc:extent": 30799,
+            "dc:extent": 30829,
             "tableSchema": {
                 "columns": [
                     {
